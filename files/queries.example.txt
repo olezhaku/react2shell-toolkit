@@ -1,0 +1,3 @@
+# Add one Shodan query per line.
+# Example:
+http.title:"Example application"

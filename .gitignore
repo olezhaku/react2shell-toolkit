@@ -1,0 +1,34 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Tool-generated and local working data
+scan_results.json
+files/targets.txt
+files/trash.txt
+files/vulnerable.txt
+files/queries.txt
+*.log
+*.dump
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
